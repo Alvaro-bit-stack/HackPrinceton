@@ -127,6 +127,6 @@ The starter is wired end to end with simple stand-ins, so each person can replac
 - **Signer:** shows each sign as a word on a card until the 3D signer or video clips go in.
 
 ## Stretch: child to parent
-The Practice page and `ml/recognizer.py` read a child's signs from the camera. They work as a starter but are not on the critical path. Pick them up only after the main goal or the pivot demos cleanly.
+The Practice page and `ml/recognizer.py` read a child's signs from the camera. They work as a starter but are not on the critical path. Pick them up only after the main goal or the pivot demos cleanly.    
 
 </details>
